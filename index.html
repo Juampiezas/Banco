@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banreservas - El banco de todos los dominicanos</title>
+    <meta name="description" content="Banreservas ofrece soluciones financieras completas para personas, empresas y el sector gubernamental. Descubre nuestros productos y servicios bancarios modernos.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-left">
+                    <span>USD $</span>
+                    <span>Compra Go Go</span>
+                    <span>Venta Go go</span>
+                </div>
+                <div class="top-right">
+                    <span>Canales Banreservas</span>
+                    <span>Sobre Nosotros</span>
+                    <span>Mapa</span>
+                    <span>Calculadoras</span>
+                    <span>Acceder a TuBanco</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo-section">
+                    <div class="logo">BANRESERVAS</div>
+                    <span class="tagline">El banco de todos los dominicanos</span>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <a href="#" class="nav-link">PERSONAL</a>
+                    <a href="#" class="nav-link">PREFERENTE</a>
+                    <a href="#" class="nav-link">PYME</a>
+                    <a href="#" class="nav-link">EMPRESARIAL</a>
+                    <a href="#" class="nav-link">GUBERNAMENTAL</a>
+                    <a href="#" class="nav-link">INTERNACIONAL</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Navigation -->
+    <nav class="services-nav">
+        <div class="container">
+            <div class="services-links">
+                <a href="#" class="service-link">CUENTAS</a>
+                <a href="#" class="service-link">INVERSIONES</a>
+                <a href="#" class="service-link">TARJETAS</a>
+                <a href="#" class="service-link">PRÉSTAMOS</a>
+                <a href="#" class="service-link">SEGUROS</a>
+                <a href="#" class="service-link">REMESAS, IMPUESTOS Y SERVICIOS</a>
+                <a href="#" class="service-link">ATENCIÓN AL USUARIO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu">
+        <div class="mobile-menu-content">
+            <button class="mobile-menu-close" onclick="toggleMobileMenu()">×</button>
+            <div class="mobile-menu-links">
+                <a href="#" class="mobile-link">PERSONAL</a>
+                <a href="#" class="mobile-link">PREFERENTE</a>
+                <a href="#" class="mobile-link">PYME</a>
+                <a href="#" class="mobile-link">EMPRESARIAL</a>
+                <a href="#" class="mobile-link">GUBERNAMENTAL</a>
+                <a href="#" class="mobile-link">INTERNACIONAL</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title" id="heroTitle">La movida está en tus manos</h1>
+                        <h2 class="hero-subtitle" id="heroSubtitle">con Expomóvil Banreservas</h2>
+                        <button class="btn-hero" id="heroButton">CONOCE MÁS</button>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop" alt="Familia usando banca móvil" />
+                        <div class="hero-image-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Navigation Arrows -->
+                <button class="hero-nav-btn hero-prev" onclick="prevSlide()">‹</button>
+                <button class="hero-nav-btn hero-next" onclick="nextSlide()">›</button>
+            </div>
+
+            <!-- Slide Indicators -->
+            <div class="slide-indicators">
+                <button class="slide-indicator active" onclick="goToSlide(0)"></button>
+                <button class="slide-indicator" onclick="goToSlide(1)"></button>
+                <button class="slide-indicator" onclick="goToSlide(2)"></button>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Necesidades</h2>
+                </div>
+
+                <div class="services-icons">
+                    <button class="services-arrow">‹</button>
+                    
+                    <div class="service-item active">
+                        <div class="service-icon">🏠</div>
+                        <p>Amuebla tu casa</p>
+                        <div class="service-indicator"></div>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-icon">🚗</div>
+                        <p>Compra el carro que deseas</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-icon">🏘️</div>
+                        <p>Compra o remodela tu casa</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-icon">💰</div>
+                        <p>Construye tu patrimonio</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-icon">🎓</div>
+                        <p>Cumple tus Metas de Estudio</p>
+                    </div>
+                    
+                    <button class="services-arrow">›</button>
+                </div>
+
+                <div class="services-content">
+                    <h3>Con nuestras soluciones</h3>
+                    <h4>financieras puedes amueblar tu</h4>
+                    <h4>casa como prefieras</h4>
+                    <p>¡Equipa y decora tu casa como lo deseas, con las facilidades de los productos financieros que tenemos para ti!</p>
+                    <button class="btn-secondary">SOLUCIONES FINANCIERAS</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Properties Section -->
+        <section class="properties-section">
+            <div class="properties-overlay"></div>
+            <div class="container">
+                <div class="properties-content">
+                    <div class="properties-spacer"></div>
+                    <div class="properties-text">
+                        <h2>Bienes Adjudicados</h2>
+                        <h3>disponibles para la</h3>
+                        <h3>venta</h3>
+                        
+                        <div class="properties-share">
+                            <span>SHARE</span>
+                            <div class="social-icons">
+                                <a href="#">📘</a>
+                                <a href="#">🐦</a>
+                                <a href="#">📷</a>
+                            </div>
+                        </div>
+                        
+                        <button class="btn-outline">CONOCE MÁS</button>
+                    </div>
+                </div>
+                <button class="properties-nav-btn">›</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Contact -->
+                <div class="footer-section">
+                    <h3>CONTACTO</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <span>809 960 2121</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span>Encuentra una Oficina, Cajero o Subagente CERCA próximo a ti</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <span>contacto@banreservas.com</span>
+                    </div>
+                    <div class="investment-text">
+                        <p>¿Deseas invertir en República Dominicana?</p>
+                        <p>Would you like to invest in the Dominican Republic?</p>
+                    </div>
+                    
+                    <div class="social-media">
+                        <a href="#">📘</a>
+                        <a href="#">❌</a>
+                        <a href="#">📷</a>
+                        <a href="#">📺</a>
+                        <a href="#">💼</a>
+                    </div>
+                    
+                    <div class="certification">
+                        <div class="cert-badge">
+                            SSB
+                            <div>ENTIDAD AUTORIZADA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Us -->
+                <div class="footer-section">
+                    <h3>SOBRE NOSOTROS</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Visión, Misión y Valores</a></li>
+                        <li><a href="#">Voluntariado banreservas</a></li>
+                        <li><a href="#">Centro Cultural Banreservas</a></li>
+                        <li><a href="#">Responsabilidad social</a></li>
+                        <li><a href="#">Memorias anuales</a></li>
+                        <li><a href="#">Sé parte de nosotros</a></li>
+                        <li><a href="#">Noticias y Prensa</a></li>
+                        <li><a href="#">Consejo de Directores</a></li>
+                        <li><a href="#">Principales Ejecutivos</a></li>
+                        <li><a href="#">Despacho del Presidente Ejecutivo</a></li>
+                    </ul>
+                </div>
+
+                <!-- Subsidiaries -->
+                <div class="footer-section">
+                    <h3>FILIALES</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">ARS Reservas</a></li>
+                        <li><a href="#">Seguros Reservas</a></li>
+                        <li><a href="#">AFP Reservas</a></li>
+                        <li><a href="#">Fiduciaria Reservas</a></li>
+                        <li><a href="#">AFI Reservas</a></li>
+                        <li><a href="#">Inversiones & Reservas</a></li>
+                        <li><a href="#">Inmobiliaria Reservas</a></li>
+                        <li><a href="#">Fundación Reservas del País</a></li>
+                    </ul>
+                </div>
+
+                <!-- Information -->
+                <div class="footer-section">
+                    <h3>INFORMACIONES</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Tu seguridad</a></li>
+                        <li><a href="#">Lista bienes disponibles</a></li>
+                        <li><a href="#">Monitor financiero</a></li>
+                        <li><a href="#">Tarifario de productos y servicios</a></li>
+                        <li><a href="#">Histórico de tarifarios</a></li>
+                        <li><a href="#">Protección al Usuario</a></li>
+                        <li><a href="#">Reclamaciones</a></li>
+                        <li><a href="#">Propiedades bajo costo</a></li>
+                        <li><a href="#">Línea Ética</a></li>
+                        <li><a href="#">Manual de Políticas</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Los fondos depositados en Banreservas están cubiertos por la garantía de depósitos otorgada por el Fondo de Contingencia creado por el artículo 64 de la Ley Monetaria y Financiera hasta la suma de RD$1,800,000.00.</p>
+                <div class="footer-bottom-content">
+                    <span>mailto:inversiones@banreservas.com</span>
+                    <button class="help-btn">Ayuda en línea</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
